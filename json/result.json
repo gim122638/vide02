@@ -1,0 +1,12 @@
+[
+    {
+        "division": "제 76회",
+        "examDate": "2025-10-18 (토)",
+        "pass": true
+    },
+    {
+        "division": "제 75회",
+        "examDate": "2025-08-22 (토)",
+        "pass": false
+    }
+]

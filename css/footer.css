@@ -1,0 +1,110 @@
+/* -----------------------------------
+   Footer 전체
+----------------------------------- */
+footer {
+    background: linear-gradient(180deg, #d9b48a, #c6a078);
+    color: #3b2a1a;
+    padding: 55px 20px 35px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* -----------------------------------
+   Footer 레이아웃
+----------------------------------- */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+}
+
+/* 상단 INFO 영역 */
+.footer-inbox {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+/* 각 블록 공통 */
+.footer-info,
+.footer-contact {
+    min-width: 240px;
+    text-align: center;
+}
+
+/* 타이틀 */
+.footer-info h4,
+.footer-contact h4 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    border-bottom: 2px solid rgba(0,0,0,0.1);
+    padding-bottom: 6px;
+}
+
+/* 사이트 소개 텍스트 */
+.footer-info p,
+.footer-contact p {
+    margin: 4px 0;
+}
+
+/* -----------------------------------
+   SNS 아이콘
+----------------------------------- */
+.footer-contact .social-icons {
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.footer-contact .social-icons img {
+    width: 32px;
+    height: 32px;
+    transition: transform 0.25s ease, filter 0.25s ease;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+}
+
+.footer-contact .social-icons img:hover {
+    transform: scale(1.22);
+    filter: brightness(1.18);
+}
+
+/* -----------------------------------
+   하단 법적 안내
+----------------------------------- */
+.footer-legal {
+    text-align: center;
+    color: #3b2a1a;
+    font-size: 13px;
+    opacity: 0.9;
+    line-height: 1.4;
+}
+
+/* -----------------------------------
+   반응형 개선
+----------------------------------- */
+@media (max-width: 720px) {
+    footer {
+        padding: 45px 18px;
+    }
+
+    .footer-inbox {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .footer-info,
+    .footer-contact {
+        text-align: center;
+    }
+
+    .footer-contact .social-icons {
+        justify-content: center;
+    }
+}

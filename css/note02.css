@@ -1,0 +1,267 @@
+/* ==========================
+   기본 body, main 스타일
+========================== */
+body {
+    background: #2f3b29;
+    color: #fff;
+    padding-top: 90px;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+main {
+    min-height: calc(100vh - 170px);
+    margin: 0 auto;
+    padding: 30px;
+    max-width: 1000px;
+}
+
+/* ==========================
+   제목, 설명, 새 글 버튼
+========================== */
+.note-title {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.note-desc {
+    text-align: center;
+    color: #ffeab7;
+    margin-bottom: 40px;
+}
+
+.write-btn {
+    background: linear-gradient(180deg, #f8d59a, #d8b480);
+    color: #3c2a17;
+    padding: 14px 20px;
+    font-weight: 700;
+    border-radius: 12px;
+    display: inline-block;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.write-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* ==========================
+   질문 박스
+========================== */
+.question-box {
+    background: linear-gradient(145deg, #3e4a36, #2f3b29);
+    padding: 20px 25px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.question-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.45);
+}
+.question-box h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #fff;
+    font-weight: 700;
+}
+.question-box p {
+    color: #e6e0c8;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* 질문 버튼 영역 */
+.question-buttons {
+    margin-top: 12px;
+}
+
+/* ==========================
+   답변 입력 영역
+========================== */
+.answer-input-area textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: vertical;
+    font-size: 14px;
+    color: #333;
+}
+.answer-input-area .btn {
+    padding: 6px 12px;
+    border-radius: 8px;
+    margin-left: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* ==========================
+   답변 박스
+========================== */
+.answer-box {
+    background: #4a553f;
+    padding: 12px 18px;
+    border-radius: 12px;
+    margin-top: 12px;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.5;
+    position: relative;
+    transition: background 0.2s;
+}
+.answer-box:hover {
+    background: #556045;
+}
+
+/* ==========================
+   버튼 스타일
+========================== */
+.answer-btn {
+    background-color: #4DA6FF;
+    color: #fff;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+.answer-btn:hover {
+    background-color: #1E90FF;
+    transform: translateY(-1px);
+}
+
+/* 질문 삭제 버튼 */
+.btn-delete-question {
+    background-color: #FF6B6B;
+    color: #fff;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+.btn-delete-question:hover {
+    background-color: #E53935;
+    transform: translateY(-2px);
+}
+
+/* 답변 삭제 버튼 */
+.btn-delete-answer {
+    background-color: #C49A6C; 
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+}
+.btn-delete-answer:hover {
+    background-color: #B07F4E;
+    transform: translateY(-1px);
+}
+
+/* ==========================
+   모달 스타일
+========================== */
+.modal-bg {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.modal h2 {
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    color: #333;
+    text-align: center;
+}
+
+.modal input[type="text"], .modal textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.modal textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.modal .btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.modal .btn-save { background-color: #4CAF50; color: #fff; margin-right: 10px; }
+.modal .btn-cancel { background-color: #f44336; color: #fff; }
+
+/* ==========================
+   피네이션
+========================== */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.pagination button {
+    background: #3b4733;
+    color: #ffe18a;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.1s;
+}
+
+/* 호버 효과 */
+.pagination button:hover {
+    background: #556644;
+}
+
+/* 현재 페이지 */
+.pagination button.active {
+    background: #ffe18a;
+    color: #3b2a1a;
+}
+
+/* 비활성(첫 페이지에서 이전, 마지막 페이지에서 다음) */
+.pagination button:disabled {
+    opacity: 0.45;
+    cursor: default;
+    background: #3b4733;
+    color: #ffe18a;
+}
+

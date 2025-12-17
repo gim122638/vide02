@@ -1,0 +1,227 @@
+/* -----------------------------------
+   기본 설정
+------------------------------------ */
+* {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Pretendard', sans-serif;
+    background: #2f3b29;
+    color: #fff;
+    padding-top: 90px;
+    line-height: 1.5;
+}
+
+/* 메인 */
+main { flex: 1; }
+
+#main-guide {
+    min-height: calc(100vh - 400px);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;   /* ← 높이를 서로 동일하게 맞춰줌 */
+    gap: 40px;
+    margin: 25px;
+}
+
+/* -----------------------------------
+   공통 레이아웃
+------------------------------------ */
+.section-row {
+    width: 700px;
+    max-width: 100%;
+    margin: 20px auto 5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-box,
+.round-box {
+    width: 700px;
+    max-width: 100%;
+    background: #3d4937;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.gradient-box {
+    background: linear-gradient(180deg,#556448,#3f4a3a);
+}
+
+/* -----------------------------------
+   메인 왼쪽 텍스트
+------------------------------------ */
+.main-text {
+    flex: 1;
+    min-width: 320px;
+    max-width: 520px;
+}
+
+.main-text h1 {
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.main-text p {
+    font-size: 17px;
+    margin-bottom: 10px;
+    color: #ffeab7;
+    text-align: center;
+}
+
+.main-text,
+.main-right {
+    display: flex;
+    flex-direction: column; /* 내부가 늘어나도 균일 정렬 */
+}
+
+.main-right > * {
+    width: 100%;
+    min-width: 320px;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* -----------------------------------
+   Quick Menu
+------------------------------------ */
+.quick-menu {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+}
+
+.quick-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* 수직 중앙 */
+    align-items: center; 
+    flex: 0 0 calc(50% - 16px);
+    background: linear-gradient(180deg, #f8d59a, #d8b480);
+    color: #3c2a17;
+    min-height: 120px;
+    padding: 18px 20px;
+    border-radius: 14px;
+    text-align: center;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.quick-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.quick-item small {
+    display: block;
+    font-size: 13px;
+    margin-top: 7px;
+    font-weight: 600;
+}
+
+/* -----------------------------------
+   Top3 인기 요약 카드
+------------------------------------ */
+.popular-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.pop-card {
+    width: 100%;
+    background: #3d4937;
+    padding: 11px;
+    border-radius: 12px;
+    min-height: 80px;
+    transition: 0.25s;
+}
+
+.pop-card:hover { transform: translateY(-4px); }
+
+.pop-card h5 { font-size: 17px; margin-bottom: 8px; }
+.pop-card p { font-size: 14px; color: #f4e2a8; }
+
+
+/* -----------------------------------
+   D-day + 오늘의 한 줄
+------------------------------------ */
+.countdown-box {
+    width: 100%;
+    background: #3d4937;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.countdown-box h4 { color: #ffeab7; margin-bottom: 8px; }
+.countdown-time { font-size: 32px; font-weight: 800; }
+
+.daily-fact {
+    width: 100%;
+    padding: 18px;
+    border-radius: 12px;
+    background: linear-gradient(180deg,#556448,#3f4a3a);
+}
+
+.daily-fact strong { font-size: 16px; }
+
+/* -----------------------------------
+   공지사항
+------------------------------------ */
+.full-notice {
+    width: 100%;
+    max-width: 1200px;
+    margin: 10px auto 20px;   /* 위 10px으로 줄임 */
+}
+
+
+.notice {
+    width: 100%;
+    background: #3d4937;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.notice h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffeab7;
+}
+
+.notice ul li {
+    padding: 10px 6px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    justify-content: space-between;
+}
+
+.notice ul li:hover {
+    background: rgba(255,255,255,0.04);
+}
+
+.notice ul li small {
+    display: block;
+    font-size: 12px;
+    margin-top: 3px;
+    color: #d4ccb8;
+}

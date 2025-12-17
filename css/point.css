@@ -1,0 +1,16 @@
+.highlight{
+    display: inline;
+    background: linear-gradient(120deg, #A4C400 0%, #A4C400 100%);
+    border-radius: 10px;
+    box-decoration-break: clone; /* 글자가 줄바꿈될 때도 자연스럽게 적용 */
+    -webkit-box-decoration-break: clone;
+    padding: 0 6px; /* 글자 주변 여백 */
+}
+.point{
+   display: inline-block;       /* transform 적용을 위해 필요 */
+    font-weight: bold;           /* strong처럼 굵게 */
+    transform: scale(1.05);       /* 글자보다 20% 크게 */
+    transform-origin: left bottom; /* 확대 기준점 */
+    color: white; 
+    padding: 0 5px 0 0;
+}

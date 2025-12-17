@@ -1,0 +1,134 @@
+/* 기본 설정 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: 'Pretendard', sans-serif;
+    background: #2f3b29;
+    color: #fff;
+    padding-top: 90px;
+}
+
+/* 메인 영역 */
+main {
+    flex: 1;
+    min-height: calc(100vh - 170px);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* 페이지 제목 */
+.page-title {
+    font-size: 28px;
+    color: #ffe18a;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* 회차별 기출 카드 리스트 */
+.quiz-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3열 */
+    gap: 20px;
+    justify-items: center;
+}
+
+/* 개별 카드 스타일 */
+.quiz-card {
+    width: 100%;       
+    max-width: 320px;
+    min-height: 210px;
+    background: #3b4733;
+    border-radius: 12px;
+    padding: 20px;              /* 패딩 증가로 내부 여유 공간 확보 */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s;
+}
+
+.quiz-card:hover {
+    transform: translateY(-4px);
+}
+
+/* 카드 제목 */
+.quiz-card h4 {
+    margin-bottom: 12px;
+    font-size: 22px;
+    color: #ffe18a;
+}
+
+/* 카드 설명 */
+.quiz-card p {
+    font-size: 16px;
+    color: #cfc7b8;
+    flex: 1;
+    margin-bottom: 12px;
+}
+
+/* 다운로드 버튼 */
+.download-btn {
+    background: linear-gradient(180deg, #f6c985, #d2a679);
+    color: #3b2a1a;
+    text-align: center;
+    font-weight: 700;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.download-btn:hover {
+    background: linear-gradient(180deg, #d2a679, #f6c985);
+}
+
+/* 페이지네이션 버튼 */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.page-btn {
+    background: #3b4733;
+    color: #ffe18a;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.page-btn:hover {
+    background: #556644;
+}
+
+.page-btn.active {
+    background: #ffe18a;
+    color: #3b2a1a;
+}
+
+
+
+/* 반응형 */
+@media (max-width: 720px) {
+    .quiz-list {
+        grid-template-columns: 1fr; /* 1열 */
+    }
+    .quiz-card {
+        max-width: 320px;         /* 모바일에서 카드 최대 너비 확대 */
+        min-height: 220px;        /* 높이도 증가 */
+        padding: 20px;
+    }
+}

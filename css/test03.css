@@ -1,0 +1,89 @@
+body {
+    font-family: 'Pretendard', sans-serif;
+    background: #2f3b29;
+    color: #fff;
+    padding-top: 90px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* 섹션 제목 */
+#result-main h2 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffe18a;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* 테이블 컨테이너 */
+.result-container {
+    width: 95%;
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    padding: 20px;
+    background: rgba(200, 200, 180, 0.15); /* 밝은 카드 느낌 */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* 테이블 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+thead th {
+    background: #3b4733;
+    color: #ffe18a;
+    font-weight: 700;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+tbody tr {
+    background: rgba(46, 63, 37, 0.85);
+    border-bottom: 1px solid #3b4733;
+    transition: transform 0.2s, background 0.2s;
+}
+
+tbody tr:hover {
+    background: #3b4733;
+    transform: translateX(2px);
+}
+
+tbody td {
+    padding: 10px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.pass {
+    color: #4ade80; /* 합격 초록 */
+    font-weight: 700;
+}
+
+.fail {
+    color: #f87171; /* 불합격 빨강 */
+    font-weight: 700;
+}
+
+/* 모바일 대응 */
+@media screen and (max-width: 480px) {
+    thead th, tbody td {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    #result-main h2 {
+        font-size: 24px;
+    }
+}

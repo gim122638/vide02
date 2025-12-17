@@ -1,0 +1,89 @@
+html, body {
+    height: 100%; 
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Pretendard', sans-serif;
+    background: #2f3b29;
+    padding-top: 90px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;               /* main이 남는 공간을 채우도록 */
+}
+
+#schedule-main h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: #ffe18a;
+    text-align: center;
+}
+
+#schedule-main p {
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #cfc7b8;
+    text-align: center;
+}
+
+.schedule-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+thead th {
+    background: #3b4733;
+    color: #ffe18a;
+    font-weight: 700;
+    padding: 12px 8px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+tbody tr {
+    background: #2f3b29;
+    border-bottom: 1px solid #3b4733;
+    transition: background 0.2s;
+}
+
+tbody tr:hover {
+    background: #3b4733;
+}
+
+tbody td {
+    padding: 10px 8px;
+    text-align: center;
+    color: #fff;
+}
+
+tbody td span {
+    color: #f6c985;
+    font-weight: 700;
+}
+
+/* 모바일 대응 */
+@media screen and (max-width: 480px) {
+    thead th, tbody td {
+        padding: 8px 6px;
+        font-size: 13px;
+    }
+
+    #schedule-main h1 {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,106 @@
+/* 공통 */
+html, body {
+    height: 100%; 
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Pretendard', sans-serif;
+    background: #2f3b29;
+    padding-top: 90px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1; /* main이 남는 공간 채우기 */
+}
+
+/* 섹션 제목 */
+#schedule-main h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+    color: #ffe18a;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* 섹션 컨테이너: 배경 투명하게, 테이블과 구분 */
+.schedule-container, 
+.fee-container, 
+.materials-container, 
+.cancel-container {
+    width: 95%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: #3e4b36;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.materials-container li{
+    text-align: center;
+}
+
+/* 테이블 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+thead th {
+    background: #3b4733; /* 진한 녹색 */
+    color: #ffe18a;
+    font-weight: 700;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+tbody tr {
+    background: rgba(46, 63, 37, 0.8); /* 표 배경: 카드와 구분 */
+    border-bottom: 1px solid #3b4733;
+    transition: transform 0.2s, background 0.2s;
+}
+
+tbody tr:hover {
+    background: #3b4733;
+    transform: translateX(3px);
+}
+
+tbody td {
+    padding: 10px;
+    text-align: center;
+    color: #fff;
+    font-size: 15px;
+}
+
+tbody td span {
+    color: #f6c985;
+    font-weight: 700;
+}
+
+/* 모바일 대응 */
+@media screen and (max-width: 480px) {
+    thead th, tbody td {
+        padding: 8px 6px;
+        font-size: 13px;
+    }
+
+    #schedule-main h2 {
+        font-size: 24px;
+    }
+
+    .schedule-container, 
+    .fee-container, 
+    .materials-container, 
+    .cancel-container {
+        padding: 15px;
+    }
+}

@@ -1,0 +1,265 @@
+body {
+    background: #2f3b29;
+    color: #fff;
+    padding-top: 90px;
+}
+
+main {
+    min-height: calc(100vh - 170px);
+    margin: 0 auto;
+    padding: 30px;
+    max-width: 1000px;
+}
+
+/* 모달 배경 */
+.modal-bg {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease;
+}
+
+/* 모달 박스 */
+.modal {
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    position: relative;
+    animation: slideIn 0.3s ease;
+}
+
+.modal h2 {
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    color: #333;
+    text-align: center;
+}
+
+.modal input[type="text"], .modal textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.modal input[type="text"]:focus,
+.modal textarea:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+.modal textarea {
+    height: 140px;
+    resize: vertical;
+}
+
+.modal .btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.modal .btn-save {
+    background-color: #4CAF50;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.modal .btn-save:hover {
+    background-color: #45a049;
+}
+
+.modal .btn-cancel {
+    background-color: #f44336;
+    color: #fff;
+}
+
+.modal .btn-cancel:hover {
+    background-color: #e53935;
+}
+
+/* 애니메이션 */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes slideIn {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* 반응형: 모바일에서 모달 너비 조정 */
+@media (max-width: 480px) {
+    .modal { padding: 20px 15px; }
+    .modal h2 { font-size: 1.4rem; }
+}
+
+/* 버튼 스타일 */
+.btn {
+    padding: 8px 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-save { background-color: #4CAF50; color: #fff; }
+.btn-cancel { background-color: #f44336; color: #fff; }
+.btn-edit { background-color: #2196F3; color: #fff; }
+.btn-delete { background-color: #f44336; color: #fff; }
+
+/* 텍스트 영역 */
+textarea, input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+textarea { height: 120px; resize: vertical; }
+
+/* 글 작성 버튼 */
+.write-btn {
+    cursor: pointer;
+    display: inline-block;
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin: 20px 0px;
+}
+
+/* 게시글 박스 스타일 개선 */
+.post-box {
+    background: linear-gradient(145deg, #3e4a36, #2f3b29); /* 은은한 그라데이션 */
+    padding: 20px 25px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+}
+
+/* 호버 시 강조 효과 */
+.post-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.45);
+}
+
+/* 제목 */
+.post-box h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #fff;
+    font-weight: 700;
+}
+
+/* 본문 */
+.post-box p {
+    color: #e6e0c8;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* 삭제/수정 버튼 위치 */
+.post-buttons {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    gap: 8px;
+}
+
+/* 버튼 스타일 개선 */
+.post-buttons .btn {
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-edit { background-color: #4DA6FF; color: #fff; }
+.btn-edit:hover { background-color: #1E90FF; }
+
+.btn-delete { background-color: #FF6B6B; color: #fff; }
+.btn-delete:hover { background-color: #E63946; }
+
+/* 글 작성 버튼 */
+.write-btn {
+    background: linear-gradient(180deg, #f8d59a, #d8b480);
+    color: #3c2a17;
+    padding: 14px 20px;
+    font-weight: 700;
+    border-radius: 12px;
+    display: inline-block;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.write-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* 비어있을 때 표시 박스 */
+.empty-box {
+    background: #3e4a36;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    color: #e6e0c8;
+    font-size: 16px;
+}
+
+/* 피네이션 생성 */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.pagination button {
+    background: #3b4733;
+    color: #ffe18a;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s, transform 0.1s;
+}
+
+/* 호버 효과 */
+.pagination button:hover {
+    background: #556644;
+}
+
+/* 현재 페이지 */
+.pagination button.active {
+    background: #ffe18a;
+    color: #3b2a1a;
+}
+
+/* 비활성(첫 페이지에서 이전, 마지막 페이지에서 다음) */
+.pagination button:disabled {
+    opacity: 0.45;
+    cursor: default;
+    background: #3b4733;
+    color: #ffe18a;
+}

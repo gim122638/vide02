@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>정보 공유</title>
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/note01.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="src/img/mainLogo.png" alt="사이트 로고">
+            <span>한능검 합격 기원!</span>
+        </a>
+    </div>
+
+    <nav>
+        <ul>
+            <li class="menu" data-target="sub1">시대별 핵심 정리</li>
+            <li class="menu" data-target="sub2">기출문제</li>
+            <li class="menu" data-target="sub3">시험정보</li>
+            <li class="menu" data-target="sub4">게시판</li>
+        </ul>
+    </nav>
+</header>
+
+<!-- 서브메뉴 -->
+<ul id="sub1" class="submenu">
+    <li><a href="page01.html">선사시대</a></li>
+    <li><a href="page02.html">삼국시대 ~ 후삼국시대</a></li>
+    <li><a href="page03.html">고려시대</a></li>
+    <li><a href="page04.html">조선시대</a></li>
+    <li><a href="page05.html">근대</a></li>
+    <li><a href="page06.html">일제강점기</a></li>
+    <li><a href="page07.html">현대</a></li>
+</ul>
+
+<ul id="sub2" class="submenu">
+    <li><a href="menu2-1.html">회차별 기출</a></li>
+</ul>
+
+<ul id="sub3" class="submenu">
+    <li><a href="test01.html">시험 일정</a></li>
+    <li><a href="test02.html">응시 안내</a></li>
+    <li><a href="test03.html">응시 결과</a></li>
+</ul>
+
+<ul id="sub4" class="submenu">
+    <li><a href="note01.html">정보 공유</a></li>
+    <li><a href="note02.html">질문/답변</a></li>
+</ul>
+
+<main>
+    <h1 class="note-title">정보 공유 게시판</h1>
+    <p class="note-desc">공부한 내용, 정리 노트, 시험 후 느낀 점 등을 자유롭게 공유하는 공간입니다.</p>
+
+    <div class="write-btn" id="openModal">+ 새 글 작성하기</div>
+
+    <!-- 모달 -->
+    <div class="modal-bg" id="modalBg">
+        <div class="modal">
+            <h2>노트 작성</h2>
+            <input type="text" id="noteTitle" placeholder="제목을 입력하세요">
+            <textarea id="noteContent" placeholder="내용을 입력하세요..."></textarea>
+            <div>
+                <button class="btn btn-save" id="saveNote">저장</button>
+                <button class="btn btn-cancel" id="cancelNote">취소</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 게시글 목록(샘플) -->
+    <div id="noteList">
+        <div class="post-box static">
+            <h3>📌 85회 시험 본 후기 공유합니다!</h3>
+            <p>난이도는 전 회차보다 조금 쉬웠던 것 같습니다. 근대·일제 파트에서 고득점 가능!</p>
+        </div>
+
+        <div class="post-box static">
+            <h3>📚 조선 실학 정리 노트 공유</h3>
+            <p>중농학파 / 중상학파 핵심 비교표 생성해서 업로드 합니다.</p>
+        </div>
+
+        <div class="post-box static">
+            <h3>📖 한국사 힘든 분들을 위한 암기 팁</h3>
+            <p>연표 만들 때 '사건-왕-결과' 흐름으로 정리하면 기억에 오래 남아요.</p>
+        </div>
+    </div>
+    <div id="pagination" class="pagination"></div>
+</main>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-inbox">
+            <div class="footer-info">
+                <h4>한능검 공부 사이트</h4>
+                <p>핵심 요약, 기출문제, 시험정보까지 한눈에!</p>
+            </div>
+
+            <div class="footer-contact">
+                <h4>연락처 & SNS</h4>
+                <p>Email: yj020209@naver.com</p>
+                <p>전화번호: 010-7191-8058</p>
+            </div>
+        </div>
+
+        <div class="footer-legal">
+            <small>© 2025 All Rights Reserved.</small>
+            <small>이 사이트의 모든 자료는 참고용이며 저작권법에 의해 보호됩니다.</small>
+        </div>
+    </div>
+</footer>
+
+<script src="js/header.js"></script>
+<script src="js/note01.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+body {
+    font-family: 'Pretendard', sans-serif;
+    background: #2f3b29;
+    color: #fff;
+    padding-top: 90px;
+}
+main {
+    max-width: 1000px;
+    min-height: calc(100vh - 170px);
+    margin: 0 auto;
+    padding: 20px;
+}
+h2 {
+    color: #ffe18a;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.summary-table th,
+.summary-table td {
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 12px 15px;
+    text-align: left;
+}
+.summary-table th {
+    background-color: #3e4b36;
+    color: #ffe18a;
+}
+.summary-table tr {
+    background-color: rgba(255,255,255,0.03);
+}
+.summary-table tr:hover {
+    background-color: rgba(255,255,255,0.08);
+}
+.download-btn {
+    background: linear-gradient(180deg, #f6c985, #d2a679);
+    color: #3b2a1a;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-right: 6px;
+}
+.download-btn:hover {
+    background: linear-gradient(180deg, #d2a679, #f6c985);
+}
+@media(max-width:720px){
+    .summary-table th,.summary-table td{font-size:14px;padding:8px;}
+}
