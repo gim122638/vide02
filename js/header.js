@@ -1,34 +1,95 @@
-const menus = document.querySelectorAll('nav ul li.menu');
-const submenus = document.querySelectorAll('.submenu');
+const menus = document.querySelectorAll('nav ul li.menu')
+const submenus = document.querySelectorAll('.submenu')
+const toggleBtn = document.querySelector('.menu-toggle')
+const nav = document.querySelector('header nav')
 
-// 클릭하면 해당 서브메뉴 토글
+// 모바일 판별 (항상 최신 상태 유지)
+const isMobile = () => window.matchMedia('(max-width: 768px)').matches
+
+/* =========================
+   메뉴 클릭
+========================= */
 menus.forEach(menu => {
-    menu.addEventListener('click', () => {
-        const targetId = menu.getAttribute('data-target');
-        const submenu = document.getElementById(targetId);
+  menu.addEventListener('click', e => {
+    e.stopPropagation()
 
-        // 다른 서브메뉴는 닫기
-        submenus.forEach(sm => {
-            if (sm !== submenu) sm.style.display = 'none';
-        });
+    const targetId = menu.dataset.target
+    const submenu = document.getElementById(targetId)
 
-        // 메뉴 위치 계산
-        const rect = menu.getBoundingClientRect();
-        submenu.style.top = (rect.bottom + window.scrollY + 40) + 'px'; // 약간 여유
-        submenu.style.left = (rect.left + window.scrollX - 40) + 'px';
+    // 다른 서브메뉴 닫기
+    submenus.forEach(sm => {
+      if (sm !== submenu) sm.style.display = 'none'
+    })
 
-        // 현재 서브메뉴 토글
-        if(submenu.style.display === 'block') {
-            submenu.style.display = 'none';
-        } else {
-            submenu.style.display = 'block';
-        }
-    });
-});
+    if (isMobile()) {
+      /* ✅ 모바일: 메뉴 바로 아래에 위치 */
+      submenu.style.position = 'static'
+      submenu.style.width = '100%'
 
-// 서브메뉴 영역 클릭 외부에서 클릭 시 닫기
-document.addEventListener('click', e => {
-    if (!e.target.closest('nav')) { // nav 외부 클릭 시
-        submenus.forEach(sm => sm.style.display = 'none');
+      // menu 바로 뒤로 이동
+      menu.after(submenu)
+    } else {
+      /* PC: 기존 드롭다운 유지 */
+      const rect = menu.getBoundingClientRect()
+      submenu.style.position = 'absolute'
+      submenu.style.top = rect.bottom + window.scrollY + 10 + 'px'
+      submenu.style.left = rect.left + window.scrollX + 'px'
     }
-});
+
+    submenu.style.display =
+      submenu.style.display === 'block' ? 'none' : 'block'
+  })
+})
+
+
+/* =========================
+   서브메뉴 클릭 시 유지
+========================= */
+submenus.forEach(sub => {
+  sub.addEventListener('click', e => {
+    e.stopPropagation()
+  })
+})
+
+/* =========================
+   햄버거 버튼
+========================= */
+if (toggleBtn && nav) {
+  toggleBtn.addEventListener('click', e => {
+    e.stopPropagation()
+
+    nav.classList.toggle('open')
+    toggleBtn.textContent = nav.classList.contains('open') ? '✕' : '☰'
+
+    // 네비 닫히면 서브메뉴도 닫기
+    if (!nav.classList.contains('open')) {
+      submenus.forEach(sm => sm.style.display = 'none')
+    }
+  })
+}
+
+/* =========================
+   nav 클릭 시 닫히지 않게
+========================= */
+nav.addEventListener('click', e => {
+  e.stopPropagation()
+})
+
+/* =========================
+   바깥 클릭 시 전체 닫기
+========================= */
+document.addEventListener('click', () => {
+  submenus.forEach(sm => sm.style.display = 'none')
+  nav.classList.remove('open')
+  toggleBtn.textContent = '☰'
+})
+
+/* =========================
+   리사이즈 대응
+========================= */
+window.addEventListener('resize', () => {
+  submenus.forEach(sm => {
+    sm.style.display = 'none'
+    sm.removeAttribute('style')
+  })
+})

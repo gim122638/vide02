@@ -4,20 +4,20 @@
         "desc": "2025년 4회 한국사 검정능력시험",
         "basic": null,
         "advanced": {
-            "quiz": "/src/file/76_adv_quiz.pdf",
-            "answer": "/src/file/76_adv_answer.pdf"
+            "quiz": "src/file/76_adv_quiz.pdf",
+            "answer": "src/file/76_adv_answer.pdf"
         }
     },
     {
         "title": "제75회 기출문제",
         "desc": "2025년 3회 한국사 검정능력시험",
         "basic": {
-            "quiz": "/src/file/75_basic_quiz.pdf",
-            "answer": "/src/file/75_basic_answer.pdf"
+            "quiz": "src/file/75_basic_quiz.pdf",
+            "answer": "src/file/75_basic_answer.pdf"
         },
         "advanced": {
-            "quiz": "/src/file/75_adv_quiz.pdf",
-            "answer": "/src/file/75_adv_answer.pdf"
+            "quiz": "src/file/75_adv_quiz.pdf",
+            "answer": "src/file/75_adv_answer.pdf"
         }
     },
     {
